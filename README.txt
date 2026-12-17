@@ -1,1 +1,1 @@
-estamos aprendiendo gitflow
+estamos aprendiendo gitflow con comandos de consola
