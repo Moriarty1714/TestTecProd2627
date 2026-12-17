@@ -1,1 +1,1 @@
-estamos aprendiendo gitflow
+estamos aprendiendo gitflow con un cliente para facilitarnos la vida
